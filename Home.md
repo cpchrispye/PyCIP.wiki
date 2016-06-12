@@ -34,7 +34,7 @@ no session required to perform the method. defaults to broadcast on UDP. returns
   
 returns a value unique to the ENIP_Originator allowing the it to demux messages received to the clients of ENIP_Originator
 
-## send_encap
+### send_encap
 `.send_encap(data, send_id=None, receive_id=None)`
   
 send an encapsulated message to the target. 
@@ -45,3 +45,6 @@ send an encapsulated message to the target.
 
   if receive_id is a number then then ENIP_Originator shall listen for response and demux on receive_id 
 
+###  connected
+`.connected`
+reports state of the ENIP_Originator 
