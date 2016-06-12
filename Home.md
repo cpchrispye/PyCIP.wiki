@@ -23,4 +23,13 @@ unregisters session, currently does not check if successful. Will also close all
 ### `.list_identity(target_ip='255.255.255.255', target_port=44818, udp=True)`
 no session required to perform the method. defaults to broadcast on UDP. returns `list` of responses in the format of CIP Identity Item
 
+### `get_next_sender_context()`
+returns a value unique to the ENIP_Originator allowing the it to demux messages received to the clients of ENIP_Originator
+
+## `send_encap(data, send_id=None, receive_id=None)`
+send an encapsulated message to the target. 
+  if send_id is number then a connected send is used, using the send_id 
+  else and unconnected send is performed 
+
+  if receive_id is a number then then ENIP_Originator shall listen for response and demux on receive_id 
 
